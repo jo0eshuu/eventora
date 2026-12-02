@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "845355541102",
+    "project_id": "eventora-39613",
+    "storage_bucket": "eventora-39613.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845355541102:android:3249d9ddbc8bacd707fc7f",
+        "android_client_info": {
+          "package_name": "com.example.eventora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdb6VrHUoZMFokBREfyErGe8J-BX8t3yM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
